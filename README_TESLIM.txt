@@ -12,9 +12,5 @@ Calistirma:
 python kayit_defteri.py
 python kayit_defteri_sadece_listeler.py
 
-Teslimden once tamamlanacaklar:
-1. Programi kendi bilgisayarinda calistir ve en az uc menu islemini gosteren gercek ekran goruntulerini PDF'deki test ciktilariyla degistir.
-2. kayit_defteri.py dosyasini GitHub depona yukle ve PDF'deki GitHub URL alanina depo baglantisini yaz.
-3. YZ beyanini okuyup onayliyorsan imzala.
 
 
