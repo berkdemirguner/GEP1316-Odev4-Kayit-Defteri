@@ -17,4 +17,4 @@ Teslimden once tamamlanacaklar:
 2. kayit_defteri.py dosyasini GitHub depona yukle ve PDF'deki GitHub URL alanina depo baglantisini yaz.
 3. YZ beyanini okuyup onayliyorsan imzala.
 
-Not: Program ornek girdilerle test edilmistir. GitHub deposu olusturulmadigi icin gercek depo baglantisi eklenmemistir.
+
